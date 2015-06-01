@@ -1,0 +1,1 @@
+WP Behance Project Display plugin is developed by [Fuyuko Gratton](http://fuyuko.net)
